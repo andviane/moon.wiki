@@ -1,6 +1,6 @@
 Shows the real time view of the Moon, providing information about the current Moon phase.
 
-![Screenshot](http://ultrastudio.org/upload/MoonPhaseAndroid-28173600.png)
+![Screenshot](http://ultrastudio.org/en/Image:MoonPhase-1.0.jar.jpg)
 
 This code has been originally belonged to the set of ["shallow sky" astronomy applets](http://www.shallowsky.com/software/javastuff.html), developed by [Akkana Peck](http://www.shallowsky.com/software/index.html) as long ago as in 1996 to run on Sharp Zaurus PDA. These series, named "akklets" by the developer, also includes live views of other planets. These applets have been released under GPL license.
 
